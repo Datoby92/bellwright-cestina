@@ -1,0 +1,42 @@
+# namespace<TAB>klic<TAB>preklad (prikaz "apply")
+	0C5075415C0D4CE6BAEEA3187A1BD8D6	Jednobarevné
+	0CB41DDE97224A9DB964AC9520C4F223	Lesní
+	0F99C47F46F7303015D49B9D4338F120	Zablokovat
+	236CC3754CE4795B9D7EF2AD4A76CE55	Držet pozici
+	2C364DBD483CB2F4E34F308F730D9917	Nasednout
+	36EEEEF04BE881319AF8AF9309D5B021	Na místa
+	3811F4AE4671300CE868B7B2DC9EA6A1	Krmivo:
+	4910C994D1B148729236D4248E01CEC8	Pohladit
+	4BF50D2DBA424D6493E2661F61E41022	Chov
+	4E1AA72E44F565B23EF163943419155E	Nadojit mléko
+	52D4423ACB5A4D9984B138E82B09A9A5	Tichá voda
+	76C1635443414A26B7B8051ADA4B65D0	Jantarová
+	7AF2D3F89612459C9A952F5B11F18169	Nakrmit
+	A8388A4349A8A86FFF64969433F3EC83	Oves
+	B73AB005423AD8C6C5AA85AEDADCA28A	Heron
+	BCE9639F4214B5C8C3B78BB6720FD6C7	Oves
+	C2EB24CD47D5CEDE5FAA648CA75BC325	Ne, neviděl.
+	D8C9710035204AB7BEA792A93BE23947	Parádník
+	DC94495995CA4F1490F57855EEF97A56	Zimuvzdorný
+	DCEBF8B449885F9C30B9B5B71F476271	Obsadit
+	EEF0A4DB475F1C54609044A71D045C18	Svítání
+	F64F975E5C4047CF8E5BDECB75DC25AD	Dlouhověk
+/Game/Mist/UI/Screens/Animals/Farm/Management/Details/Tabs/AnimalFarmManagementDetailsBreedTabWidget	0024291D01444E589B6393665123ED34	Žádné vlastnosti
+/Game/Mist/UI/Screens/Animals/Farm/Management/Details/Tabs/AnimalFarmManagementDetailsBreedTabWidget	F3615E6CDCFA449B9985CF317CDA22FB	Základní hodnoty
+AdminBanPlayerWidget	BlockPlayer	Zablokovat
+AnimalBreed	TypeBalanced	Kob
+Animals	Structure_AwayFrom	Dál od
+Cheats	RunHeader	Spustit
+EquipmentToolAction	Hammering	Stavění
+MistFieldFarming	FieldSow	Zasít
+MistFieldFarming	FieldWater	Zalít
+MistHorseFeedInteractable	FeedHorseNotHungry	Nemá hlad
+TextChat	BlockAction	Zablokovat
+	600F4EC14513DF459EDD1197D812C3B3	Tesákovo štěně
+	3CE6DE4140CA347A011BF5B7505C58C5	Kde najdu vaši vůdkyni, Tesáka?
+	7B76DC4B4F285540F5908F94CD0298C2	Tesák by měla být ve svých komnatách.
+	955E70CD454FFDB7CB5F0995945A716F	Tesák je ve svých komnatách, být tebou bych byl opatrný. Nemá dobrý den.
+	98D24EE844986E6F6776DE80C1D212D8	Tesák by měla být ve svých komnatách.
+	98F1020940A3E4B3421DDFA6A17F8C00	Tesák je ve svých komnatách, být tebou bych byl opatrný. Nemá dobrý den.
+	C5AA4E2C456DB5531CAA268CC2A0AAD6	Nevím. Promluv s Tesákem – možná pro tebe něco má.
+	E97D661A4652B90AA53EA489DFF42399	Jestli chceš mluvit s Tesákem znovu, budeš se muset osvědčit.

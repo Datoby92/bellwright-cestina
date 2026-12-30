@@ -1,7 +1,7 @@
 BELLWRIGHT – ČEŠTINA
 Fanouškovský překlad, překlad zařídil TheraWoW.com
-Verze překladu: 1.0.1 (pro Steam build 24840601, září 2026)
-Přeloženo: 100 % textů hry (28 880 řetězců)
+Verze překladu: 1.1.0 (pro Steam build 27319866, prosinec 2026)
+Přeloženo: 100 % textů hry (31 454 řetězců)
 
 ===========================================================
  AUTOMATICKÁ INSTALACE (doporučeno)

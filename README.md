@@ -5,7 +5,7 @@
 Fanouškovský český překlad hry **Bellwright** (Donkey Crew, Unreal Engine 5).
 Překlad zařídil [TheraWoW.com](https://therawow.com).
 
-**Stav: 100 % textů přeloženo** (28 880 řetězců) · verze 1.0.1 · Steam build 24840601
+**Stav: 100 % textů přeloženo** (31 454 řetězců) · verze 1.1.0 · Steam build 27319866
 
 ---
 
@@ -32,7 +32,7 @@ Veškerý text hry je v jednom souboru `Game.locres`. Hra ho hledá podle
 nastaveného jazyka ve složce `Content/Localization/Game/<jazyk>/`.
 
 ```
-source/en/Game.locres      anglický originál z hry (28 880 řetězců) — nikdy se needituje
+source/en/Game.locres      anglický originál z hry (31 454 řetězců) — nikdy se needituje
         │
         ├─ export ─────────► cestina.po        pracovní soubor s překladem
         │                         ▲
@@ -180,8 +180,12 @@ Znovu je potřeba jen tehdy, když hra dostane aktualizaci.
 
 ## Po aktualizaci hry
 
+Stačí samotný `pakchunk0-Windows.pak` (texty jsou v něm, velký `.ucas` není potřeba).
+Klíč AES musí ležet jako `aes.txt` v kořeni složky, kterou nástroj dostane.
+
 ```bash
 # 1) vytáhnout nový anglický locres do source/en/Game.locres
+tools/UEExtractor/UEExtractor.exe <složka hry> --extract-locres -v=5.6 --path=Bellwright/Content/Localization/Game/en
 # 2) přenést hotové překlady na nové texty
 python tools/bwloc.py export source/en/Game.locres -o cestina.po --merge
 ```

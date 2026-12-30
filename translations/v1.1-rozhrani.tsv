@@ -1,0 +1,552 @@
+# Aktualizace 1.1 (Steam build 27319866)
+Commands	Povely
+Riding too slow	Jedeš příliš pomalu
+Colour presets	Předvolby barev
+Primary colour	Hlavní barva
+Secondary colour	Druhá barva
+Tertiary colour	Třetí barva
+Allow breeding	Povolit páření
+Breeding is forbidden for this breed in the studbook.	Páření tohoto plemene je v plemenné knize zakázáno.
+Open in studbook	Otevřít v plemenné knize
+Related to	Příbuzní
+This breed is marked for culling in the studbook.	Toto plemeno je v plemenné knize určeno k vybití.
+Acceleration (m/s²)	Zrychlení (m/s²)
+Base stats	Základní hodnoty
+No traits	Žádné vlastnosti
+Not yet established. A breed needs at least two living horses before it can cross with other breeds.	Zatím neustálené. Plemeno potřebuje aspoň dva žijící koně, aby se mohlo křížit s jinými plemeny.
+Saddlebag slots	Místa v brašnách
+Top speed (km/h)	Nejvyšší rychlost (km/h)
+Choose breeds	Vybrat plemena
+Cull	Vybít
+Not established	Neustálené
+Partners	Partneři
+Studbook	Plemenná kniha
+No breeds match. Buy or breed horses, or change the filters above.	Žádné plemeno neodpovídá. Kup nebo odchovej koně, případně změň filtry výše.
+Search breeds or traits	Hledat plemena nebo vlastnosti
+Server Browser	Prohlížeč serverů
+Join	Připojit se
+Mode	Režim
+Ping	Odezva
+Players	Hráči
+Search by name	Hledat podle názvu
+Server	Server
+Incompatible Version	Nekompatibilní verze
+Enter the server password	Zadej heslo serveru
+Display heraldry	Zobrazit erb
+Limit	Limit
+No Outhouse in this settlement: stock above item limits is not discarded.	V této osadě není kadibudka: zásoby nad limity předmětů se nevyhazují.
+Avoid inbreeding	Zabránit příbuzenskému křížení
+Every pair here is related, so no foals will be born. Bring in an unrelated horse or untick Avoid inbreeding.	Všechny páry jsou tu příbuzné, takže se žádná hříbata nenarodí. Přiveď nepříbuzného koně, nebo zruš volbu Zabránit příbuzenskému křížení.
+No allowed breeding pairs here. Check the breed rules in the studbook.	Nejsou tu žádné povolené chovné páry. Zkontroluj pravidla plemen v plemenné knize.
+Only related horses can breed here. Their foals will be inbred.	Pářit se tu mohou jen příbuzní koně. Jejich hříbata budou z příbuzenského křížení.
+Allowed	Povoleno
+Here	Zde
+In settlement	V osadě
+Vehicles	Vozidla
+Spots	Stání
+Nothing selected - add a crop below to start farming.	Nic není vybráno – začni hospodařit tím, že níže přidáš plodinu.
+Crops	Plodiny
+Switch crop	Změnit plodinu
+Cut Down	Pokácet
+In stock: 0	Na skladě: 0
+Workers pick this crop until the settlement has this many in stock, then leave the fruit on the trees.	Dělníci sklízejí tuto plodinu, dokud jí osada nemá na skladě tolik, a pak nechají plody na stromech.
+Use horses	Používat koně
+Cut down fruit trees	Kácet ovocné stromy
+In the settlement	V osadě
+Unlimited: this item never stops the hunt	Neomezeno: tento předmět lov nikdy nezastaví
+Person:	Osoba:
+Used by:	Používá:
+Shown once the animal is grown.	Zobrazí se, až zvíře dospěje.
+{AnimalType} {AnimalGender}, {AnimalName} has fallen in battle and will recover where it fell, injured.	V boji padlo zvíře {AnimalName} ({AnimalType}, {AnimalGender}). Zotaví se se zraněním tam, kde padlo.
+{AnimalType} {AnimalGender}, {AnimalName} has fallen in battle and will return to the stables injured.	V boji padlo zvíře {AnimalName} ({AnimalType}, {AnimalGender}). Vrátí se zraněné do stájí.
+{AnimalType} {AnimalGender}, {AnimalName} was injured and lost her pregnancy.	{AnimalName} ({AnimalType}, {AnimalGender}) utrpěla zranění a přišla o mládě.
+{StructureName} is out of animal feed.	Ve stavbě {StructureName} došlo krmivo.
+Unblock	Odblokovat
+A new breed has been established: {BreedName}	Ustálilo se nové plemeno: {BreedName}
+Ambler	Vytrvalec
+Any partner	Jakýkoli partner
+Chance a mutation is beneficial {Value}	Šance, že mutace bude prospěšná {Value}
+Charger	Bitevník
+Crossbreed #{Number}	Kříženec č. {Number}
+Crossbreed of {ParentA} and {ParentB}	Kříženec plemen {ParentA} a {ParentB}
+Cull {Breed}?\n\nEvery animal of this breed in your husbandries will be slaughtered, except those set to Protect, reserved horses and horses kept at a tie stand.\n\n{Breed} may go extinct forever.	Vybít plemeno {Breed}?\n\nVšechna zvířata tohoto plemene ve tvých chovech budou poražena, kromě těch s nastavením Chránit, vyhrazených koní a koní na úvazištích.\n\nPlemeno {Breed} může navždy vyhynout.
+Dancer	Tanečník
+Enter a name for this breed	Zadej název tohoto plemene
+Founder breed	Zakládající plemeno
+Health {Health}, Stamina {Stamina}, Speed {TopSpeed} km/h, Acceleration {Acceleration}, Turning {Turning}, Slots {Carry}	Zdraví {Health}, výdrž {Stamina}, rychlost {TopSpeed} km/h, zrychlení {Acceleration}, zatáčení {Turning}, místa {Carry}
+Highly inbred	Silné příbuzenské křížení
+Horses of this breed may mate. Untick to stop every horse of this breed from breeding. Pregnancies already under way still finish.	Koně tohoto plemene se mohou pářit. Zrušením volby zabráníš v páření všem koním tohoto plemene. Už probíhající březosti se přesto dokončí.
+Moderately inbred	Střední příbuzenské křížení
+Mutation chance {Value}	Šance na mutaci {Value}
+Never with...	Nikdy s…
+Offshoot #{Number}	Odnož č. {Number}
+Offshoot of {ParentA}	Odnož plemene {ParentA}
+Only with...	Jen s…
+Packer	Nosič
+Quick	Hbitý
+Racer	Závodník
+Slaughters every animal of this breed in your husbandries, except those set to Protect, reserved horses and horses kept at a tie stand.	Porazí všechna zvířata tohoto plemene ve tvých chovech, kromě těch s nastavením Chránit, vyhrazených koní a koní na úvazištích.
+Slightly inbred	Mírné příbuzenské křížení
+Variant #{Number}	Varianta č. {Number}
+Variant of the {ParentA} and {ParentB} cross	Varianta křížence plemen {ParentA} a {ParentB}
+{Breeder}'s {Type}	{Type} z chovu {Breeder}
+{Count} living	žijících: {Count}
+{Foal} {Type}	{Type} {Foal}
+{Name} of {Place}	{Name} ({Place})
+{Origin}, generation {Generation}	{Origin}, generace {Generation}
+{Place} {Trait}	{Trait} {Place}
+{Place} {Type}	{Type} {Place}
+{Stat} {Type}	{Stat} {Type}
+{Trait} {Type}	{Trait} {Type}
+{Value} (breed {Standard})	{Value} (plemeno {Standard})
+Braking	Brzdění
+Digestion speed	Rychlost trávení
+Health regeneration	Obnova zdraví
+Riding power	Síla v jízdě
+Stamina regeneration	Obnova výdrže
+Turning speed	Rychlost zatáčení
+Away from	Směr od
+Coat is clean	Srst je čistá
+Dirty	Špinavý
+Draw lance	Vytáhnout dřevec
+Fed	Nakrmené
+Home stables: {Name}	Domovské stáje: {Name}
+Horses kept at a tie stand cannot be slaughtered.	Koně na úvazištích nelze porazit.
+In combat	V boji
+Not breeding	Nepáří se
+Requires a horse brush	Vyžaduje kartáč na koně
+Reserved	Vyhrazeno
+Reserved by {Name}	Vyhradil si: {Name}
+Reserved horses cannot be slaughtered. Remove the reservation first.	Vyhrazené koně nelze porazit. Nejdřív zruš vyhrazení.
+Revive ({Item})	Oživit ({Item})
+Skill too low to use currently equipped lance	Příliš nízká dovednost pro používaný dřevec
+Stow lance	Schovat dřevec
+another player	jiný hráč
+{HorseName} can't be ridden by companions right now.	Na koni {HorseName} teď družiníci jet nemohou.
+{HorseName} is already assigned to another rider.	Kůň {HorseName} je už přidělen jinému jezdci.
+{HorseName} is reserved and can't be ridden by companions.	Kůň {HorseName} je vyhrazený a družiníci na něm jezdit nemohou.
+{HorseName} is too young to be ridden.	Kůň {HorseName} je na jízdu příliš mladý.
+{Horse}: {Skill} rose to {Level}/{Cap}	{Horse}: {Skill} se zvyšuje na {Level}/{Cap}
+{Name}\nRider: {Rider}	{Name}\nJezdec: {Rider}
+Command this squad and show it in your HUD and squad switching.	Velet tomuto oddílu a zobrazit ho na obrazovce i při přepínání oddílů.
+Squads {VisibleSquads}/{MaxSquads}	Oddíly {VisibleSquads}/{MaxSquads}
+Stop commanding this squad and hide it from your HUD and squad switching.	Přestat velet tomuto oddílu a skrýt ho z obrazovky i z přepínání oddílů.
+You can command at most {MaxSquads} squads. Stop commanding another squad first.	Velet můžeš nejvýš {MaxSquads} oddílům. Nejdřív přestaň velet jinému.
+{PlayerName} took command of {SquadName}	{PlayerName} přebírá velení nad oddílem {SquadName}
+Crops: {Count}	Plodiny: {Count}
+Rows: {Count}	Řádky: {Count}
+Snap: Off	Přichytávání: vypnuto
+Snap: {Angle}°	Přichytávání: {Angle}°
+Trees: {Count}	Stromy: {Count}
+Blocked	Zablokováno
+Must be supported	Musí být podepřeno
+Too long	Příliš dlouhé
+Too short	Příliš krátké
+Upgrade to {UpgradeName}	Vylepšit na {UpgradeName}
+A caravan can't find a road to its next stop	Karavana nemůže najít cestu k další zastávce
+Caravan from {Origin} can't find a road to {Destination}	Karavana z {Origin} nemůže najít cestu do {Destination}
+Caravan {RouteName} from {Origin} can't find a road to {Destination}	Karavana {RouteName} z {Origin} nemůže najít cestu do {Destination}
+No parking of the settlement holds carts of this kind.	Žádné stání v osadě nemá povozy tohoto druhu.
+Pulled by animals	Taženo zvířaty
+Pulled by humans	Taženo lidmi
+Show on map	Zobrazit na mapě
+No path.	Žádná cesta.
+Unable to recruit enough animals.	Nepodařilo se sehnat dost zvířat.
+{Number}x {Name} ({Capacity})	{Number}x {Name} ({Capacity})
+No path	Žádná cesta
+0.25	0.25
+0.5	0.5
+0.75	0.75
+0: quarter res trace, half res reconstruct	0: trasování ve čtvrtinovém rozlišení, rekonstrukce v polovičním
+1024	1024
+16	16
+1: half res trace, upsample	1: trasování v polovičním rozlišení, převzorkování
+2048	2048
+24	24
+2: quarter res trace, full res reconstruct	2: trasování ve čtvrtinovém rozlišení, rekonstrukce v plném
+32	32
+3: cinematic, full res trace	3: filmové, trasování v plném rozlišení
+4096	4096
+8	8
+Aperture (f-stop)	Clona (f-stop)
+Autofocus (enable on an entity in the entity debugger)	Automatické ostření (zapni na entitě v ladění entit)
+Autofocus active	Automatické ostření aktivní
+Autofocus aperture (f-stop)	Clona automatického ostření (f-stop)
+Benchmark camera	Kamera pro měření výkonu
+Brightness	Jas
+Commands (one per line)	Příkazy (jeden na řádek)
+Contrast	Kontrast
+Create preset	Vytvořit předvolbu
+Delete preset	Smazat předvolbu
+Delete preset '{PresetName}'?	Smazat předvolbu „{PresetName}“?
+Distance field brick atlas depth	Hloubka atlasu bloků pole vzdáleností
+Edit presets	Upravit předvolby
+Enable custom settings (overrides scalability and config)	Zapnout vlastní nastavení (přebije škálovatelnost i konfiguraci)
+Enter preset name	Zadej název předvolby
+Focus (near <-> far, 0 = off)	Zaostření (blízko <-> daleko, 0 = vypnuto)
+Focus distance	Vzdálenost zaostření
+Focus offset (in front <-> behind, cm)	Posun zaostření (před <-> za, cm)
+Freeze world (Matrix, toggle)	Zmrazit svět (Matrix, přepínač)
+Key bindings	Klávesy
+Lumen surface cache atlas	Atlas mezipaměti povrchů Lumen
+Manual focus	Ruční ostření
+No presets	Žádné předvolby
+One console command per line	Jeden příkaz konzole na řádek
+Post process	Dodatečné efekty
+Preset '{PresetName}' executed	Předvolba „{PresetName}“ spuštěna
+Preset {PresetNumber}	Předvolba {PresetNumber}
+Preset {PresetSlot}	Předvolba {PresetSlot}
+Rename preset	Přejmenovat předvolbu
+Run preset	Spustit předvolbu
+Saturation	Sytost
+Select a preset to run...	Vyber předvolbu ke spuštění…
+Video memory tests (reset on restart; clouds and distance field memory only drops after a reload)	Testy grafické paměti (obnoví se po restartu; paměť mraků a pole vzdáleností klesne až po opětovném načtení)
+Virtual texture pool scale	Měřítko fondu virtuálních textur
+Volumetric clouds mode	Režim objemových mraků
+White temperature	Teplota bílé
+{Distance} cm	{Distance} cm
+{Distance} m	{Distance} m
+Companions are taking their horses back to the stables.	Družiníci odvádějí své koně zpět do stájí.
+No companion in this squad has a horse assigned.	Žádný družiník v tomto oddílu nemá přiděleného koně.
+Some companions are taking their horses back to the stables.	Někteří družiníci odvádějí své koně zpět do stájí.
+Some horses can't be returned: there are no stables with free space for them.	Některé koně nelze vrátit: žádné stáje pro ně nemají volné místo.
+There are no free horses in these stables.	V těchto stájích nejsou žádní volní koně.
+There are no free horses nearby.	V okolí nejsou žádní volní koně.
+There are no stables with free space to return the horses to.	Žádné stáje nemají volné místo, kam by šlo koně vrátit.
+Settlement limit reached	Dosažen limit osady
+Do you want to leave Character Creator?\nThis will also leave the session!	Chceš opustit tvorbu postavy?\nTím opustíš i hru!
+Axe Cutting	Sečení sekerou
+Welcome to Bellwright	Vítej v Bellwrightu
+You are the leader of a rebellion rising against the tyranny of Queen Osenne. Returning to your settlement, you find a distraught traveller and his two horses.\n\nChoosing to help him will earn you a steed of your own, and set a chain of events in motion. Alternatively, you're free to explore the world and forge your own path.\n\nBellwright is still a work in progress, and everything you experience is subject to change and improvement.\n\nDemo length: 15-20 minutes.	Stojíš v čele povstání proti tyranii královny Osenne. Při návratu do své osady narazíš na zoufalého poutníka a jeho dva koně.\n\nKdyž se rozhodneš mu pomoci, získáš vlastního oře a dáš do pohybu řetěz událostí. Můžeš ale také volně prozkoumávat svět a jít vlastní cestou.\n\nBellwright je stále ve vývoji a vše, co tu zažiješ, se může změnit a vylepšit.\n\nDélka ukázky: 15–20 minut.
+Being brought back	Přiváží se zpět
+Dropped	Odloženo
+Free	Volné
+Lost	Ztraceno
+On route to {Destination}	Na cestě do {Destination}
+{Stock} + {Building} (Building)	{Stock} + {Building} (staví se)
+Epic Account login failed, Crossplay was disabled	Přihlášení k účtu Epic selhalo, hra napříč platformami byla vypnuta
+Hammer	Kladivo
+Sickle	Srp
+Follow {Npc}	Následuj {Npc}
+Bandit patrols frequency	Četnost hlídek lapků
+Bandit patrols strength	Síla hlídek lapků
+Chat message HUD duration	Doba zobrazení zpráv chatu
+Crossplay is restricted by your privacy settings	Hru napříč platformami omezuje tvé nastavení soukromí
+Heraldry on characters	Erb na postavách
+Horse camera distance offset	Odsazení kamery na koni do dálky
+Horse camera horizontal offset	Vodorovné odsazení kamery na koni
+Horse camera vertical offset	Svislé odsazení kamery na koni
+Horse combat camera distance offset	Odsazení bojové kamery na koni do dálky
+Horse combat camera horizontal offset	Vodorovné odsazení bojové kamery na koni
+Horse combat camera vertical offset	Svislé odsazení bojové kamery na koni
+Horse ranged camera distance offset	Odsazení kamery střelby na koni do dálky
+Horse ranged camera horizontal offset	Vodorovné odsazení kamery střelby na koni
+Horse ranged camera vertical offset	Svislé odsazení kamery střelby na koni
+Unable to link your account for crossplay	Tvůj účet se nepodařilo propojit pro hru napříč platformami
+Unable to properly logout from crossplay	Odhlášení ze hry napříč platformami se nezdařilo
+Capping the frame rate while frame generation is on adds input lag.	Omezení snímkové frekvence při zapnutém generování snímků prodlužuje odezvu ovládání.
+FSR frame generation model	Model generování snímků FSR
+Game: {0}	Hra: {0}
+Handheld Optimization	Optimalizace pro přenosná zařízení
+NVIDIA frame generation is not supported on this version of Windows.	Generování snímků NVIDIA není v této verzi Windows podporováno.
+NVIDIA frame generation needs Hardware-accelerated GPU scheduling. Turn it on in the Windows graphics settings, then restart your PC.	Generování snímků NVIDIA vyžaduje hardwarově akcelerované plánování GPU. Zapni ho v nastavení grafiky Windows a restartuj počítač.
+NVIDIA frame generation needs a newer graphics driver. Update your NVIDIA driver, then restart the game.	Generování snímků NVIDIA vyžaduje novější ovladač grafiky. Aktualizuj ovladač NVIDIA a restartuj hru.
+Other: {0}	Ostatní: {0}
+Steam Deck Optimization	Optimalizace pro Steam Deck
+Video Memory	Grafická paměť
+Your frame rate is below 40 FPS. Frame generation adds input lag and works poorly from a low frame rate: lower some graphics settings first.	Tvá snímková frekvence je pod 40 FPS. Generování snímků prodlužuje odezvu ovládání a při nízké snímkové frekvenci funguje špatně: nejdřív sniž některá nastavení grafiky.
+{0} / {1} GB	{0} / {1} GB
+{0} GB	{0} GB
+Base	Základ
+Density	Hustota
+Emblem	Znamení
+Emblem colour	Barva znamení
+Own colours	Vlastní barvy
+Pattern colour	Barva vzoru
+Rotation	Otočení
+Scale	Velikost
+Secondary	Druhá
+Selected: {Division} · Colours: {Preset}	Vybráno: {Division} · Barvy: {Preset}
+Selected: {Emblem}	Vybráno: {Emblem}
+Selected: {Shape}	Vybráno: {Shape}
+Shape	Tvar
+Tertiary	Třetí
+Vertical position	Svislá poloha
+{Region} region · base {Color} · pattern {Pattern} in {PatternColor}	Oblast: {Region} · základ {Color} · vzor {Pattern}, barva {PatternColor}
+Players only	Jen hráči
+Broken bridle\n{Percent} maneuverability	Rozbitá uzda\n{Percent} ovladatelnost
+Broken horseshoes\n{Percent} max stamina	Rozbité podkovy\n{Percent} max. výdrž
+Broken saddle\n{Percent} agility	Rozbité sedlo\n{Percent} hbitost
+No bridle\n{Percent} maneuverability	Bez uzdy\n{Percent} ovladatelnost
+No horseshoes\n{Percent} max stamina	Bez podkov\n{Percent} max. výdrž
+No lance	Bez dřevce
+No saddle\n{Percent} agility	Bez sedla\n{Percent} hbitost
+No saddlebag	Bez sedlové brašny
+Any except {Breeds}	Jakékoli kromě {Breeds}
+Headwear and Reins	Uzda a otěže
+Horseshoes	Podkovy
+New Horse Preset	Nová sada pro koně
+Saddle	Sedlo
+Saddlebags	Sedlové brašny
+Unlocks with Staging Ground and Stable	Odemkne se se shromaždištěm a stájí
+In Combat	V boji
+Can't couch while backing up	Při couvání nelze sklopit dřevec
+Cancel Building	Zrušit stavbu
+Chat	Chat
+Command Menu	Nabídka povelů
+Cycle Field Snap Angle	Přepnout úhel přichytávání pole
+Finish Building Outline	Dokončit obrys stavby
+Next Building Variation	Další varianta stavby
+Next Channel	Další kanál
+Place Building	Umístit stavbu
+Place Building Point	Umístit bod stavby
+Plan Building	Naplánovat stavbu
+Previous Building Variation	Předchozí varianta stavby
+Alternative	Alternativní
+Gamepad preset	Předvolba ovladače
+The horse needs a saddle first	Kůň nejdřív potřebuje sedlo
+Animal Satiating	Sytost pro zvířata
+Crafting {ItemName} halted, settlement limit reached.	Výroba {ItemName} zastavena, dosažen limit osady.
+Hunting targets reached.	Cíle lovu splněny.
+Other workers are on the remaining rows	Na zbývajících řádcích pracují jiní dělníci
+{Title} ({State})	{Title} ({State})
+Assemble	Sestavit
+Classic	Klasický
+Drop all	Odhodit vše
+Machine learning	Strojové učení
+Missing {ItemName}	Chybí {ItemName}
+Move all	Přesunout vše
+Nvidia 5X	Nvidia 5X
+Nvidia 6X	Nvidia 6X
+Nvidia Dynamic	Nvidia dynamicky
+Slow down	Zpomal
+{DefaultName} "{CustomName}"	{DefaultName} „{CustomName}“
+Charge	Do útoku
+Give Orders	Dát rozkazy
+Hold Position	Držet pozici
+Your old farms, gardens and orchards have been replaced with fields. Their crops and seeds were left on the ground.	Tvé staré farmy, zahrady a sady nahradila pole. Jejich plodiny a semena zůstaly ležet na zemi.
+Cancel Cut Down	Zrušit kácení
+Cut down every {Crop} tree in this orchard and stop planting it?	Pokácet v tomto sadu všechny stromy ({Crop}) a přestat je vysazovat?
+Cutting down	Kácí se
+Enough in stock, fruit left on the trees	Na skladě je dost, plody zůstávají na stromech
+Extra trees stay until the room is needed	Stromy navíc zůstanou, dokud nebude místo potřeba
+In stock: {Count}	Na skladě: {Count}
+No {Sapling}	Chybí {Sapling}
+Planting	Vysazuje se
+Skip: no seeds	Přeskočeno: žádná semena
+Skip: settlement limit reached	Přeskočeno: dosažen limit osady
+Skip: top-up reached	Přeskočeno: zásoba doplněna
+Waiting for room	Čeká se na místo
+{Count} growing	roste: {Count}
+{Free} of {Total} rows free. Drag the dividers to share the rows between the crops.	Volné řádky: {Free} z {Total}. Přetažením dělítek rozděl řádky mezi plodiny.
+{Free} of {Total} rows free. Pick a divider and confirm to move it.	Volné řádky: {Free} z {Total}. Vyber dělítko a potvrzením ho posuň.
+{Index}. {Name}	{Index}. {Name}
+{Rows} {Rows}|plural(one=row,other=rows)	{Rows} {Rows}|plural(one=řádek,few=řádky,other=řádků)
+{Rows} {Rows}|plural(one=row,other=rows)\n{Trees} {Trees}|plural(one=tree,other=trees)	{Rows} {Rows}|plural(one=řádek,few=řádky,other=řádků)\n{Trees} {Trees}|plural(one=strom,few=stromy,other=stromů)
+{Rows} {Rows}|plural(one=row,other=rows) free	{Rows} {Rows}|plural(one=volný řádek,few=volné řádky,other=volných řádků)
+{Yield} fruit per harvest	Plodů za sklizeň: {Yield}
+Crop target reached	Cíl plodiny splněn
+Crop targets reached	Cíle plodin splněny
+Enough in stock	Na skladě je dost
+Every crop has its rows	Každá plodina má své řádky
+Fertilize	Pohnojit
+No crop to grow	Není co pěstovat
+No seeds available	Žádná semena
+No water available	Žádná voda
+No {ItemName}	Chybí {ItemName}
+Not available	Nedostupné
+Plant	Zasadit
+Waiting for crops to grow	Čeká se, až plodiny vyrostou
+Weed	Vyplít
+You cannot invite other players while restricted from online play.	Dokud máš omezenou hru online, nemůžeš zvát jiné hráče.
+{HorseName}'s gear	Výstroj koně {HorseName}
+Could not go online due to an unknown error. Please try again later.	Kvůli neznámé chybě se nelze připojit online. Zkus to prosím později.
+Failed to login. Please try again later.	Přihlášení selhalo. Zkus to prosím později.
+Manage {StructureName}	Spravovat {StructureName}
+{NpcName} is starving and will run away from enemies until {NpcGender}|gender(he eats,she eats,they eat)	{NpcName} hladoví a bude před nepřáteli utíkat, dokud se {NpcGender}|gender(nenají,nenají,nenají)
+Cheating	Podvádění
+Exploiting	Zneužívání chyb
+Offensive Profile	Urážlivý profil
+Scamming	Podvodné jednání
+Spamming	Spamování
+Verbal Abuse	Slovní napadání
+Server shutdown	Vypnutí serveru
+[{StockAmount}]	[{StockAmount}]
+Horses kept at a tie stand cannot be slaughtered	Koně na úvazištích nelze porazit
+Reserved horses cannot be slaughtered	Vyhrazené koně nelze porazit
+Block Player	Zablokovat hráče
+Enter tune name	Zadej název melodie
+Play	Přehrát
+Tune {SlotIndex}	Melodie {SlotIndex}
+{SlotIndex} / {TotalSlot}	{SlotIndex} / {TotalSlot}
+{Tempo} BPM	{Tempo} BPM
+Tune {Index}	Melodie {Index}
+{Action} (Steal)	{Action} (ukrást)
+Could not verify your online account. Please try again.	Tvůj online účet se nepodařilo ověřit. Zkus to prosím znovu.
+The server could not verify your online account. Please try again in a moment.	Server nedokázal ověřit tvůj online účet. Zkus to prosím za chvíli znovu.
+The server password is incorrect.	Heslo serveru není správné.
+This server can only be reached over IPv6, which your internet connection does not have.	Tento server je dostupný jen přes IPv6, které tvé připojení k internetu nemá.
+This server does not accept players from your platform.	Tento server nepřijímá hráče z tvé platformy.
+This server is running a different version of the game.	Na tomto serveru běží jiná verze hry.
+You cannot join this game\nCrossplay is restricted by your privacy settings	K této hře se nemůžeš připojit\nHru napříč platformami omezuje tvé nastavení soukromí
+You cannot join this session because the host has blocked you.	K této hře se nemůžeš připojit, protože tě hostitel zablokoval.
+Your internet connection was lost\nYou can keep playing offline, but other players can no longer join\nTo play online again, return to the main menu and host a new online game	Připojení k internetu bylo ztraceno\nMůžeš dál hrát offline, ale ostatní hráči se už nepřipojí\nChceš-li znovu hrát online, vrať se do hlavní nabídky a založ novou online hru
+Mount gear presets	Sady výbavy pro koně
+Mount nutrition	Výživa koní
+Wait for {Npc}	Počkej na: {Npc}
+Are you sure you want to expel {Name}?\r\n {Gender}|gender(He,She,They) will leave these lands for good.	Opravdu chceš {Name} vyhnat?\r\n {Gender}|gender(On,Ona,Oni) tyto kraje navždy opustí.
+Are you sure you want to expel {Name}?\r\n {Gender}|gender(He,She,They) will return to {Destination} and may not agree to join you again.	Opravdu chceš {Name} vyhnat?\r\n {Gender}|gender(On,Ona,Oni) se vrátí do {Destination} a znovu se k tobě přidat nemusí.
+A building is blocking this item from being placed here.	Umístění brání stavba.
+Closing edge crosses the outline	Uzavírací hrana kříží obrys
+Corners must be on dry land	Rohy musí být na souši
+Edge crosses the outline	Hrana kříží obrys
+Maximum number of points reached, close the area	Dosažen nejvyšší počet bodů, uzavři oblast
+No ground found	Nenalezena žádná zem
+No room for crop rows	Na řádky plodin tu není místo
+Outline crosses itself	Obrys se kříží sám se sebou
+Place at least 3 points	Umísti aspoň 3 body
+Point is inside the area	Bod je uvnitř oblasti
+Points are too close together	Body jsou příliš blízko u sebe
+Points are too far apart	Body jsou příliš daleko od sebe
+Too close to the previous point	Příliš blízko předchozímu bodu
+Too far away	Příliš daleko
+{Name} is currently in-use	{Name} se právě používá
+You are sending messages too quickly.	Posíláš zprávy příliš rychle.
+Failed to submit your report	Hlášení se nepodařilo odeslat
+Report {PlayerName}	Nahlásit hráče {PlayerName}
+Your report has been submitted	Tvé hlášení bylo odesláno
+Requires a {SlotName} rule	Vyžaduje pravidlo pro {SlotName}
+Wait {WaitRemainingTime}	Počkej {WaitRemainingTime}
+Main Quests	Hlavní úkoly
+Side Quests	Vedlejší úkoly
+Feed {TargetHorse}	Nakrm: {TargetHorse}
+Feed {TargetHorse} until it is {Status}	Krm, dokud nebude stav {Status}: {TargetHorse}
+Groom {TargetHorse}	Vyhřebelcuj: {TargetHorse}
+Groom {TargetHorse} until its coat is clean	Hřebelcuj, dokud nebude srst čistá: {TargetHorse}
+Pet {TargetHorse}	Pohlaď: {TargetHorse}
+Search the marked area	Prohledej vyznačenou oblast
+the horse	kůň
+{Description} ({Remaining} remaining)	{Description} (zbývá {Remaining})
+Downed. Can be revived with a healing item once the battle is over, otherwise will return home injured.	Na zemi. Po skončení boje lze oživit léčivým předmětem, jinak se vrátí domů se zraněním.
+Could not search for servers. Please try again.	Servery se nepodařilo vyhledat. Zkus to prosím znovu.
+No servers found.	Nenalezeny žádné servery.
+PlayStation	PlayStation
+Searching for servers...	Hledají se servery…
+Steam	Steam
+Unnamed server	Server bez názvu
+Xbox	Xbox
+{Count} {Count}|plural(one=server,other=servers)	{Count} {Count}|plural(one=server,few=servery,other=serverů)
+{Ping} ms	{Ping} ms
+{Players}/{MaxPlayers}	{Players}/{MaxPlayers}
+Conflicts with a fixed control	Koliduje s pevně daným ovládáním
+Hidden by a fixed control	Skryto pevně daným ovládáním
+Hides a fixed control	Skrývá pevně dané ovládání
+Adjusts the brightness of the image. Higher values make dark areas brighter.	Upravuje jas obrazu. Vyšší hodnoty zesvětlí tmavá místa.
+Always shows icons and health bars above characters. When off, they only appear while you hold the key to show them.	Vždy zobrazuje ikony a ukazatele zdraví nad postavami. Je-li vypnuto, objeví se jen při držení příslušné klávesy.
+Always shows icons on objects you can interact with. When off, they only appear while you hold the key to show them.	Vždy zobrazuje ikony na předmětech, se kterými lze něco dělat. Je-li vypnuto, objeví se jen při držení příslušné klávesy.
+Applies extra performance optimizations tuned for the Steam Deck and other handheld devices.	Použije další optimalizace výkonu vyladěné pro Steam Deck a jiná přenosná zařízení.
+Camera options. Changing any of them switches the camera preset to Custom.	Možnosti kamery. Změnou kterékoli z nich se předvolba kamery přepne na Vlastní.
+Changes the language of all in-game text.	Změní jazyk všech textů ve hře.
+Chooses the controller button layout. The diagram shows the controls for the selected preset.	Vybírá rozložení tlačítek ovladače. Nákres ukazuje ovládání pro zvolenou předvolbu.
+Chooses what the world menu key opens: the menu you used last, your inventory or settlement management.	Vybírá, co otevře klávesa nabídky světa: naposledy použitou nabídku, batoh, nebo správu osady.
+Chooses which frame generation technology to use: AMD, NVIDIA or Intel. Save and restart the game for a change to take effect.	Vybírá technologii generování snímků: AMD, NVIDIA, nebo Intel. Změna se projeví po uložení a restartu hry.
+Each action can have two keys. Left-click a slot, then press a key or mouse button, or scroll the mouse wheel, to assign it. Press Esc to cancel, or right-click a slot to clear it.	Každá akce může mít dvě klávesy. Klikni levým tlačítkem na políčko a pak stiskni klávesu či tlačítko myši nebo otoč kolečkem. Esc volbu zruší, kliknutí pravým tlačítkem políčko vymaže.
+Fullscreen gives the game exclusive control of your display. Borderless fills the screen with a window, so you can switch to other apps quickly. Windowed runs the game in a window.	Celá obrazovka dá hře výhradní kontrolu nad displejem. Bez okrajů vyplní obrazovku oknem, takže lze rychle přepínat do jiných aplikací. V okně spustí hru v běžném okně.
+Generates extra frames between rendered ones for smoother motion. It adds some input lag and turns VSync off. NVIDIA frame generation needs DLSS as the upscaling method, and Intel frame generation needs XeSS.	Vytváří snímky navíc mezi těmi vykreslenými, takže je pohyb plynulejší. Mírně prodlužuje odezvu ovládání a vypíná VSync. Generování snímků NVIDIA vyžaduje jako metodu škálování DLSS, generování snímků Intel vyžaduje XeSS.
+Hides helmets, hats and hoods on player characters. This only changes how they look: head armor still protects you.	Skryje přilby, klobouky a kápě hráčských postav. Mění to jen vzhled: zbroj na hlavě tě chrání dál.
+Hold: you aim while holding the aim button. Toggle: press the aim button once to start aiming and again to stop.	Držení: míříš, dokud držíš tlačítko míření. Přepínání: jedním stiskem začneš mířit a dalším přestaneš.
+How far away objects and details are drawn. Higher settings show more of the world in the distance.	Jak daleko se vykreslují předměty a detaily. Vyšší nastavení ukáže v dálce větší kus světa.
+How far you need to move the mouse before an item starts dragging in menus. Higher values start the drag sooner.	Jak daleko musíš pohnout myší, než se předmět v nabídkách začne přetahovat. Vyšší hodnoty zahájí přetahování dřív.
+How fast the camera moves up and down with the right stick while you aim a ranged weapon.	Jak rychle se kamera pravou páčkou pohybuje nahoru a dolů při míření střelnou zbraní.
+How fast the camera moves up and down with the right stick while you fight with a melee weapon.	Jak rychle se kamera pravou páčkou pohybuje nahoru a dolů při boji zblízka.
+How fast the camera moves up and down with the right stick.	Jak rychle se kamera pravou páčkou pohybuje nahoru a dolů.
+How fast the camera turns left and right with the right stick while you aim a ranged weapon.	Jak rychle se kamera pravou páčkou otáčí doleva a doprava při míření střelnou zbraní.
+How fast the camera turns left and right with the right stick while you fight with a melee weapon.	Jak rychle se kamera pravou páčkou otáčí doleva a doprava při boji zblízka.
+How fast the camera turns left and right with the right stick.	Jak rychle se kamera pravou páčkou otáčí doleva a doprava.
+How fast the camera turns when you move the mouse.	Jak rychle se kamera otáčí při pohybu myší.
+How large and dangerous brigand reclamation parties are. This also affects the brigand forces that attack a village while you are liberating it.	Jak velké a nebezpečné jsou dobyvatelské družiny lupičů. Ovlivňuje to i síly lupičů, které na ves útočí, když ji osvobozuješ.
+How large and dangerous raiding parties are.	Jak velké a nebezpečné jsou nájezdnické družiny.
+How light bouncing off surfaces is simulated. Lumen looks the most realistic but is the most demanding. Screen Space is cheaper. None turns it off for the best performance.	Jak se simuluje světlo odražené od povrchů. Lumen vypadá nejvěrněji, ale je nejnáročnější. Screen Space je úspornější. Volba Žádné ho kvůli nejlepšímu výkonu vypne.
+How little horizontal movement is needed to switch your block direction while fluid blocking. Higher values react to smaller movements.	Jak malý vodorovný pohyb stačí ke změně směru krytu při plynulém krytí. Vyšší hodnoty reagují na menší pohyby.
+How little vertical movement is needed to switch your block direction while fluid blocking. Higher values react to smaller movements.	Jak malý svislý pohyb stačí ke změně směru krytu při plynulém krytí. Vyšší hodnoty reagují na menší pohyby.
+How many supplies, such as food, clothing and building materials, villages use up each day.	Kolik zásob, například jídla, oděvů a stavebního materiálu, vsi denně spotřebují.
+How much prosperity a village gains when its needs are met. Prosperity lets a village support a larger and better militia.	Kolik rozkvětu ves získá, když jsou její potřeby naplněny. Díky rozkvětu ves uživí větší a lepší domobranu.
+How much prosperity a village loses when its needs are not met.	O kolik rozkvětu ves přijde, když její potřeby naplněny nejsou.
+How often bandits leave their camps to set up new camps in other areas. None stops bandit migration completely.	Jak často lapkové opouštějí své tábory a zakládají nové jinde. Volba Žádná jejich stěhování úplně zastaví.
+How often bandits raid your settlements. Raids come sooner as your settlements grow and store more goods, while guards help keep them away.	Jak často lapkové přepadají tvé osady. Nájezdy přicházejí dřív, když osady rostou a hromadí víc zboží, zatímco stráže je pomáhají držet dál.
+How often brigands send reclamation parties to retake villages you have liberated.	Jak často lupiči vysílají dobyvatelské družiny, aby získali zpět vsi, které jsi osvobodil.
+How quickly food spoils.	Jak rychle se kazí jídlo.
+How quickly weapons, tools, shields and armor lose durability when used.	Jak rychle zbraně, nástroje, štíty a zbroj ztrácejí používáním odolnost.
+How quickly you, your villagers and all other characters get hungry.	Jak rychle dostáváš hlad ty, tví vesničané a všechny ostatní postavy.
+How quickly you, your villagers and your companions gain skill experience.	Jak rychle ty, tví vesničané a družiníci získáváte zkušenosti v dovednostech.
+How strong the camera effect is while you sprint. Set it to 0 to turn the effect off.	Jak silný je efekt kamery při sprintu. Nastavením na 0 ho vypneš.
+How the game smooths jagged edges and upscales the image. TAA and TSR work on all graphics cards. FSR, XeSS and DLSS are available on supported graphics cards.	Jak hra vyhlazuje zubaté hrany a škáluje obraz. TAA a TSR fungují na všech grafických kartách. FSR, XeSS a DLSS jsou dostupné na podporovaných kartách.
+How wide the camera view is. Higher values show more of your surroundings.	Jak široký je záběr kamery. Vyšší hodnoty ukážou víc z okolí.
+How wide the view of the combat camera is.	Jak široký je záběr bojové kamery.
+In multiplayer, shows a colored marker above each other player so you can find them easily.	Ve hře více hráčů zobrazí nad každým dalším hráčem barevnou značku, abys je snadno našel.
+Inverts vertical camera movement, so moving up makes the camera look down.	Obrátí svislý pohyb kamery, takže se při pohybu nahoru dívá dolů.
+Lets you change your block direction by moving the mouse or right stick while holding block. When off, you need to release block and press it again to change direction.	Umožní měnit směr krytu pohybem myši nebo pravé páčky, zatímco kryt držíš. Je-li vypnuto, musíš kryt pustit a stisknout znovu.
+Moves the camera closer to or farther from your character.	Přiblíží nebo oddálí kameru od tvé postavy.
+Moves the camera left or right of your character.	Posune kameru vlevo nebo vpravo od tvé postavy.
+Moves the camera up or down.	Posune kameru nahoru nebo dolů.
+Moves the combat camera closer to or farther from your character.	Přiblíží nebo oddálí bojovou kameru od tvé postavy.
+Moves the combat camera left or right.	Posune bojovou kameru vlevo nebo vpravo.
+Moves the combat camera up or down.	Posune bojovou kameru nahoru nebo dolů.
+Moves the ranged camera closer to or farther from your character.	Přiblíží nebo oddálí kameru střelby od tvé postavy.
+Moves the ranged camera left or right.	Posune kameru střelby vlevo nebo vpravo.
+Moves the ranged camera up or down.	Posune kameru střelby nahoru nebo dolů.
+Mutes all NPC voice lines created with generative AI.	Ztlumí všechny hlasy postav vytvořené generativní AI.
+Mutes the game while its window is not in focus.	Ztlumí hru, když její okno není aktivní.
+Options for blocking and aiming in combat.	Možnosti krytí a míření v boji.
+Performance aims for 60 FPS with lower visual quality. Quality aims for 30 FPS with better visuals.	Výkon cílí na 60 FPS s nižší kvalitou obrazu. Kvalita cílí na 30 FPS s lepším obrazem.
+Reduces the delay between your input and what you see on screen. The available options depend on your graphics card.	Zkracuje prodlevu mezi tvým vstupem a tím, co vidíš na obrazovce. Dostupné možnosti závisí na grafické kartě.
+Scales all melee damage, whether dealt by you, your allies or your enemies.	Násobí veškeré poškození zblízka, ať ho způsobíš ty, tví spojenci, nebo nepřátelé.
+Scales all ranged damage, whether dealt by you, your allies or your enemies.	Násobí veškeré poškození střelbou, ať ho způsobíš ty, tví spojenci, nebo nepřátelé.
+Sets all the quality options below at once. Changing any of them switches the preset to Custom.	Nastaví všechny níže uvedené volby kvality najednou. Změnou kterékoli z nich se předvolba přepne na Vlastní.
+Sets the difficulty of the fishing minigame. On harder settings you lose catch progress faster when you are off target.	Určuje obtížnost rybolovu. Při těžším nastavení ztrácíš postup úlovku rychleji, když jsi mimo cíl.
+Sets the maximum frame rate. A lower cap reduces the load on your hardware, its heat and fan noise.	Určuje nejvyšší snímkovou frekvenci. Nižší strop sníží zátěž hardwaru, jeho zahřívání i hluk ventilátorů.
+Sets the size of the melee combat indicator that shows your attack and block direction. Hidden turns it off.	Určuje velikost bojového ukazatele, který zobrazuje směr tvého útoku a krytu. Volba Skrytý ho vypne.
+Sets which of your characters display your coat of arms on their armor and shields. You can still change it for a single character with Display heraldry in their inventory. Banners always display it.	Určuje, které tvé postavy nosí na zbroji a štítech tvůj erb. U jednotlivé postavy to lze změnit volbou Zobrazit erb v jejím batohu. Korouhve ho nesou vždy.
+Shows floating damage numbers when you hit a character.	Při zásahu postavy zobrazí nad ní čísla poškození.
+Shows the effects of dialogue choices in brackets, such as changes to trust or renown, or starting a fight.	U voleb v rozhovoru zobrazí v závorkách jejich následky, například změnu důvěry či věhlasu nebo začátek boje.
+Smooths out mouse movement. Turn it off for more direct and responsive camera control.	Vyhlazuje pohyb myši. Vypni ho, chceš-li přímější a pohotovější ovládání kamery.
+Static keeps the camera steady, with no sprint effect and no separate combat or aiming camera. Dynamic turns all camera effects on. Changing any camera option switches the preset to Custom.	Statická drží kameru v klidu, bez efektu sprintu a bez zvláštní kamery pro boj či míření. Dynamická zapne všechny efekty kamery. Změnou kterékoli možnosti kamery se předvolba přepne na Vlastní.
+Stops tutorial pop-ups from appearing.	Přestane zobrazovat okna s výukou.
+Switches to a dedicated camera when you aim a ranged weapon. The ranged camera options below adjust it.	Při míření střelnou zbraní přepne na zvláštní kameru. Upravíš ji možnostmi kamery střelby níže.
+Switches to a dedicated camera when you fight with a melee weapon. The combat camera options below adjust it.	Při boji zblízka přepne na zvláštní kameru. Upravíš ji možnostmi bojové kamery níže.
+Switches to a dedicated camera when you talk to a character.	Při rozhovoru s postavou přepne na zvláštní kameru.
+Syncs frames to the refresh rate of your monitor to stop screen tearing, at the cost of slightly higher input lag. Not available while frame generation is on.	Sladí snímky s obnovovací frekvencí monitoru a zabrání trhání obrazu za cenu mírně delší odezvy ovládání. Při zapnutém generování snímků není dostupné.
+The audio output device the game is currently using.	Zvukové výstupní zařízení, které hra právě používá.
+The density and draw distance of grass, bushes and other plants.	Hustota a dohled trávy, keřů a dalších rostlin.
+The detail of shadows. Higher settings give sharper, more detailed shadows but lower performance.	Podrobnost stínů. Vyšší nastavení dává ostřejší a podrobnější stíny, ale snižuje výkon.
+The detail of surface textures. Higher settings need more video memory (VRAM).	Podrobnost textur povrchů. Vyšší nastavení potřebuje víc grafické paměti (VRAM).
+The detail of visual effects such as fire, smoke and particles.	Podrobnost vizuálních efektů, jako je oheň, kouř a částice.
+The graphics card the game is running on.	Grafická karta, na které hra běží.
+The overall volume of all game audio.	Celková hlasitost všech zvuků hry.
+The quality of bounced lighting. Higher settings give more accurate and less noisy lighting but lower performance.	Kvalita odraženého světla. Vyšší nastavení dává přesnější osvětlení s menším šumem, ale snižuje výkon.
+The quality of screen effects such as bloom, depth of field and ambient occlusion.	Kvalita obrazových efektů, jako je záře, hloubka ostrosti a zastínění okolím.
+The quality of the blur during fast camera and object movement. Disabled turns motion blur off.	Kvalita rozmazání při rychlém pohybu kamery a předmětů. Volba Vypnuto rozmazání pohybu vypne.
+The quality of the selected upscaling/AA method. Lower settings render at a lower resolution and upscale the image for higher FPS. Higher settings look sharper but lower performance.	Kvalita zvolené metody škálování a vyhlazování. Nižší nastavení vykresluje v nižším rozlišení a obraz zvětší, takže FPS stoupnou. Vyšší nastavení je ostřejší, ale snižuje výkon.
+The resolution the game renders at. Higher resolutions look sharper but lower performance. Borderless mode always uses your desktop resolution.	Rozlišení, ve kterém se hra vykresluje. Vyšší rozlišení je ostřejší, ale snižuje výkon. Režim bez okrajů vždy používá rozlišení plochy.
+The strength of controller vibration. Set it to 0 to turn vibration off.	Síla vibrací ovladače. Nastavením na 0 vibrace vypneš.
+The strength of the AMD CAS sharpening used with FSR. Higher values give a crisper image but can add artifacts.	Síla doostření AMD CAS používaného s FSR. Vyšší hodnoty dají ostřejší obraz, ale mohou přidat rušivé prvky.
+The strength of the sharpening applied to the final image. Higher values give a crisper image but can add artifacts.	Síla doostření výsledného obrazu. Vyšší hodnoty dají ostřejší obraz, ale mohou přidat rušivé prvky.
+The volume of NPC voice lines created with generative AI.	Hlasitost hlasů postav vytvořených generativní AI.
+The volume of character voice-overs.	Hlasitost dabingu postav.
+The volume of menu and interface sounds.	Hlasitost zvuků nabídek a rozhraní.
+The volume of sound effects in the world, such as combat, footsteps and ambience.	Hlasitost zvukových efektů ve světě, například boje, kroků a zvuků okolí.
+The volume of the music.	Hlasitost hudby.
+Turns on high dynamic range (HDR) output for brighter highlights and richer colors on HDR displays. Use HDR Settings to calibrate it for your screen.	Zapne výstup s vysokým dynamickým rozsahem (HDR) pro jasnější světla a sytější barvy na displejích HDR. Pro svou obrazovku ho vyladíš v Nastavení HDR.
+Video memory (VRAM) used by the game and by other programs. When it is full, textures can look blurry and the game can stutter.	Grafická paměť (VRAM), kterou používá hra a ostatní programy. Když se zaplní, textury mohou být rozmazané a hra se může zasekávat.
+When on, armor needs a minimum skill level before it can be equipped. This applies to you and your villagers.	Je-li zapnuto, zbroj vyžaduje k nasazení určitou úroveň dovednosti. Platí pro tebe i pro tvé vesničany.
+When on, bandits periodically attack your settlements. Turn it off to stop all raids.	Je-li zapnuto, lapkové pravidelně útočí na tvé osady. Vypnutím všechny nájezdy zastavíš.
+When on, raids and brigand reclamation parties can happen at the same time. When off, a new threat waits until the current one is over.	Je-li zapnuto, nájezdy a dobyvatelské družiny lupičů mohou přijít současně. Je-li vypnuto, nová hrozba počká, až ta současná skončí.
+When on, weapons and tools need a minimum skill level before they can be equipped. This applies to you and your villagers.	Je-li zapnuto, zbraně a nástroje vyžadují k použití určitou úroveň dovednosti. Platí pro tebe i pro tvé vesničany.
+When on, you can play online with people on other platforms. This links your account with an Epic Games account.	Je-li zapnuto, můžeš hrát online s lidmi na jiných platformách. Tvůj účet se tím propojí s účtem Epic Games.
+When on, your outposts can be raided too, not just your main village. Your main village is the settlement with the most residents.	Je-li zapnuto, nájezdy mohou přijít i na tvé základny, nejen na hlavní ves. Tvou hlavní vsí je osada s nejvíce obyvateli.
+When you block, your guard automatically turns toward the attack of your opponent.	Když se kryješ, kryt se automaticky natočí proti útoku soupeře.
+Horse training speed	Rychlost výcviku koně
+You are too far from host	Jsi příliš daleko od hostitele
+[hidden]	[skryto]
+Bandage ({Item})	Obvázat ({Item})
+No bandages or salves	Žádné obvazy ani masti
